@@ -1,0 +1,13 @@
+{
+  "name": "cripto-segura",
+  "version": "1.0.0",
+  "description": "Demonstração de criptografia e hash no Node.js",
+  "main": "cripto_segura.js",
+  "type": "module",
+  "scripts": {
+    "start": "node cripto_segura.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
